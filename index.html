@@ -84,8 +84,14 @@
   .contact .btn:hover{background:#e9eaec}
   footer{padding:30px 0;font-size:14px;color:var(--muted)}
   footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  footer a{text-decoration:none;margin-left:16px;color:var(--ink);font-weight:600}
-  footer a:hover{text-decoration:underline}
+  footer .social{display:flex;gap:10px;flex-wrap:wrap}
+  footer .social a{display:inline-flex;align-items:center;gap:8px;margin:0;padding:8px 16px 8px 10px;border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;transition:background .15s,color .15s}
+  footer .social a svg{width:20px;height:20px;flex:none}
+  footer .social a svg .bg{fill:var(--ink)}
+  footer .social a svg .fg{fill:#fff}
+  footer .social a:hover{background:var(--ink);color:#fff}
+  footer .social a:hover svg .bg{fill:#fff}
+  footer .social a:hover svg .fg{fill:var(--ink)}
   @media (max-width:640px){nav a.hide{display:none}.hero{padding-top:64px;padding-bottom:56px}section{padding:56px 0}}
 </style>
 </head>
@@ -180,7 +186,10 @@
 <footer>
   <div class="wrap row">
     <span>&copy; 2026 Fay Digital. Rawalpindi, Pakistan.</span>
-    <span><a href="https://www.linkedin.com/company/getfaydigital" rel="noopener" target="_blank">LinkedIn</a> &middot; <a href="https://www.facebook.com/getfaydigital" rel="noopener" target="_blank">Facebook</a></span>
+    <span class="social">
+      <a href="https://www.linkedin.com/company/getfaydigital" rel="noopener" target="_blank" aria-label="Fay Digital on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="bg" width="24" height="24" rx="5"/><text class="fg" x="12" y="17.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15">in</text></svg>LinkedIn</a>
+      <a href="https://www.facebook.com/getfaydigital" rel="noopener" target="_blank" aria-label="Fay Digital on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="bg" cx="12" cy="12" r="12"/><text class="fg" x="13.2" y="20" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="20">f</text></svg>Facebook</a>
+    </span>
   </div>
 </footer>
 
